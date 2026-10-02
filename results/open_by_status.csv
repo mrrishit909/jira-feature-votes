@@ -1,0 +1,31 @@
+product,status,open
+Jira,Gathering Interest,5498
+Jira Service Mgmt,Gathering Interest,4401
+Confluence,Gathering Interest,4177
+Bitbucket,Gathering Interest,1331
+Jira Software,Gathering Interest,158
+Jira Service Mgmt,Future Consideration,63
+Jira Service Mgmt,Reviewing,53
+Confluence,Under Consideration,47
+Jira,Under Consideration,46
+Jira Service Mgmt,Under Consideration,42
+Jira,In Progress,38
+Confluence,Future Consideration,37
+Jira,Future Consideration,37
+Confluence,In Progress,33
+Jira Service Mgmt,In Progress,29
+Confluence,Not Being Considered,25
+Jira,Not Being Considered,25
+Confluence,Reviewing,23
+Jira Service Mgmt,Not Being Considered,22
+Bitbucket,Reviewing,20
+Bitbucket,Under Consideration,19
+Bitbucket,In Progress,16
+Bitbucket,Future Consideration,11
+Jira,Reviewing,11
+Jira,Waiting for Release,5
+Jira Service Mgmt,Waiting for Release,4
+Confluence,Waiting for Release,3
+Jira Software,Reviewing,2
+Bitbucket,Waiting for Release,1
+Bitbucket,Not Being Considered,1

@@ -1,0 +1,546 @@
+{
+  "cutoff": "2026-10-01",
+  "downloaded": "2026-10-02 03:21 EDT",
+  "projects": {
+    "JRACLOUD": {
+      "rows": 27917,
+      "server_counts": {
+        "Answered": 636,
+        "Cannot Reproduce": 104,
+        "Deployed": 13,
+        "Done": 167,
+        "Duplicate": 1893,
+        "Fixed": 2173,
+        "Handled by Support": 11,
+        "Incomplete": 48,
+        "Incorrectly Filed": 25,
+        "Invalid": 251,
+        "Low Engagement": 1074,
+        "Not a bug": 29,
+        "Obsolete": 345,
+        "Resolved Locally": 11,
+        "Spam": 6,
+        "Support Request": 16,
+        "Timed out": 3590,
+        "Tracked Elsewhere": 127,
+        "Unsolved Mysteries": 1,
+        "Won't Do": 2381,
+        "Won't Fix": 9356,
+        "(unresolved)": 5660
+      },
+      "server_top20_votes": [
+        [
+          "JRACLOUD-63150",
+          8084
+        ],
+        [
+          "JRACLOUD-3821",
+          5631
+        ],
+        [
+          "JRACLOUD-91581",
+          3792
+        ],
+        [
+          "JRACLOUD-4812",
+          2799
+        ],
+        [
+          "JRACLOUD-85694",
+          2463
+        ],
+        [
+          "JRACLOUD-91595",
+          2426
+        ],
+        [
+          "JRACLOUD-92887",
+          2102
+        ],
+        [
+          "JRACLOUD-85680",
+          1897
+        ],
+        [
+          "JRACLOUD-91572",
+          1848
+        ],
+        [
+          "JRACLOUD-96247",
+          1815
+        ],
+        [
+          "JRACLOUD-3156",
+          1773
+        ],
+        [
+          "JRACLOUD-72631",
+          1770
+        ],
+        [
+          "JRACLOUD-37520",
+          1754
+        ],
+        [
+          "JRACLOUD-85686",
+          1739
+        ],
+        [
+          "JRACLOUD-92573",
+          1735
+        ],
+        [
+          "JRACLOUD-3406",
+          1725
+        ],
+        [
+          "JRACLOUD-87235",
+          1667
+        ],
+        [
+          "JRACLOUD-6851",
+          1618
+        ],
+        [
+          "JRACLOUD-88861",
+          1608
+        ],
+        [
+          "JRACLOUD-7266",
+          1597
+        ]
+      ]
+    },
+    "JSWCLOUD": {
+      "rows": 6018,
+      "server_counts": {
+        "Answered": 1067,
+        "Cannot Reproduce": 7,
+        "Deployed": 3,
+        "Done": 21,
+        "Duplicate": 806,
+        "Fixed": 1080,
+        "Handled by Support": 12,
+        "Incomplete": 3,
+        "Incorrectly Filed": 3,
+        "Invalid": 91,
+        "Low Engagement": 154,
+        "Not a bug": 8,
+        "Obsolete": 178,
+        "Resolved Locally": 2,
+        "Support Request": 43,
+        "Timed out": 421,
+        "Tracked Elsewhere": 126,
+        "Unsolved Mysteries": 2,
+        "Won't Do": 21,
+        "Won't Fix": 1810,
+        "(unresolved)": 160
+      },
+      "server_top20_votes": [
+        [
+          "JSWCLOUD-6175",
+          1079
+        ],
+        [
+          "JSWCLOUD-21494",
+          950
+        ],
+        [
+          "JSWCLOUD-3922",
+          824
+        ],
+        [
+          "JSWCLOUD-5035",
+          678
+        ],
+        [
+          "JSWCLOUD-17064",
+          676
+        ],
+        [
+          "JSWCLOUD-7804",
+          648
+        ],
+        [
+          "JSWCLOUD-9220",
+          512
+        ],
+        [
+          "JSWCLOUD-20905",
+          504
+        ],
+        [
+          "JSWCLOUD-15236",
+          476
+        ],
+        [
+          "JSWCLOUD-17582",
+          446
+        ],
+        [
+          "JSWCLOUD-7719",
+          398
+        ],
+        [
+          "JSWCLOUD-7893",
+          380
+        ],
+        [
+          "JSWCLOUD-6541",
+          351
+        ],
+        [
+          "JSWCLOUD-5345",
+          275
+        ],
+        [
+          "JSWCLOUD-6131",
+          259
+        ],
+        [
+          "JSWCLOUD-1800",
+          258
+        ],
+        [
+          "JSWCLOUD-7308",
+          247
+        ],
+        [
+          "JSWCLOUD-5117",
+          245
+        ],
+        [
+          "JSWCLOUD-16211",
+          225
+        ],
+        [
+          "JSWCLOUD-9581",
+          220
+        ]
+      ]
+    },
+    "JSDCLOUD": {
+      "rows": 9036,
+      "server_counts": {
+        "Answered": 71,
+        "Cannot Reproduce": 4,
+        "Deployed": 4,
+        "Done": 158,
+        "Duplicate": 637,
+        "Fixed": 642,
+        "Handled by Support": 11,
+        "Incomplete": 3,
+        "Incorrectly Filed": 19,
+        "Invalid": 65,
+        "Low Engagement": 534,
+        "Not a bug": 5,
+        "Obsolete": 46,
+        "Resolved Locally": 1,
+        "Spam": 17,
+        "Support Request": 33,
+        "Timed out": 306,
+        "Tracked Elsewhere": 12,
+        "Won't Do": 22,
+        "Won't Fix": 1832,
+        "(unresolved)": 4614
+      },
+      "server_top20_votes": [
+        [
+          "JSDCLOUD-5878",
+          1743
+        ],
+        [
+          "JSDCLOUD-4328",
+          1723
+        ],
+        [
+          "JSDCLOUD-631",
+          1681
+        ],
+        [
+          "JSDCLOUD-195",
+          1559
+        ],
+        [
+          "JSDCLOUD-4698",
+          1508
+        ],
+        [
+          "JSDCLOUD-270",
+          1337
+        ],
+        [
+          "JSDCLOUD-218",
+          1284
+        ],
+        [
+          "JSDCLOUD-4642",
+          1281
+        ],
+        [
+          "JSDCLOUD-4685",
+          1237
+        ],
+        [
+          "JSDCLOUD-630",
+          1224
+        ],
+        [
+          "JSDCLOUD-8389",
+          1162
+        ],
+        [
+          "JSDCLOUD-12765",
+          1152
+        ],
+        [
+          "JSDCLOUD-1476",
+          1137
+        ],
+        [
+          "JSDCLOUD-1422",
+          1136
+        ],
+        [
+          "JSDCLOUD-1627",
+          1128
+        ],
+        [
+          "JSDCLOUD-1914",
+          1050
+        ],
+        [
+          "JSDCLOUD-4519",
+          1015
+        ],
+        [
+          "JSDCLOUD-93",
+          1000
+        ],
+        [
+          "JSDCLOUD-10908",
+          998
+        ],
+        [
+          "JSDCLOUD-1511",
+          956
+        ]
+      ]
+    },
+    "CONFCLOUD": {
+      "rows": 17820,
+      "server_counts": {
+        "Answered": 1327,
+        "Cannot Reproduce": 30,
+        "Deployed": 9,
+        "Done": 152,
+        "Duplicate": 948,
+        "Fixed": 1587,
+        "Handled by Support": 5,
+        "Incomplete": 17,
+        "Incorrectly Filed": 12,
+        "Invalid": 71,
+        "Low Engagement": 1204,
+        "Not a bug": 32,
+        "Obsolete": 216,
+        "Resolved Locally": 8,
+        "Support Request": 6,
+        "Timed out": 656,
+        "Tracked Elsewhere": 240,
+        "Unsolved Mysteries": 1,
+        "Won't Do": 829,
+        "Won't Fix": 6125,
+        "(unresolved)": 4345
+      },
+      "server_top20_votes": [
+        [
+          "CONFCLOUD-2814",
+          1781
+        ],
+        [
+          "CONFCLOUD-2085",
+          1349
+        ],
+        [
+          "CONFCLOUD-46077",
+          1277
+        ],
+        [
+          "CONFCLOUD-25847",
+          1244
+        ],
+        [
+          "CONFCLOUD-67748",
+          1243
+        ],
+        [
+          "CONFCLOUD-78513",
+          1203
+        ],
+        [
+          "CONFCLOUD-27894",
+          1066
+        ],
+        [
+          "CONFCLOUD-2853",
+          1038
+        ],
+        [
+          "CONFCLOUD-7247",
+          984
+        ],
+        [
+          "CONFCLOUD-5095",
+          971
+        ],
+        [
+          "CONFCLOUD-58656",
+          962
+        ],
+        [
+          "CONFCLOUD-71300",
+          947
+        ],
+        [
+          "CONFCLOUD-3191",
+          882
+        ],
+        [
+          "CONFCLOUD-36137",
+          876
+        ],
+        [
+          "CONFCLOUD-67862",
+          830
+        ],
+        [
+          "CONFCLOUD-69537",
+          823
+        ],
+        [
+          "CONFCLOUD-65302",
+          819
+        ],
+        [
+          "CONFCLOUD-23015",
+          802
+        ],
+        [
+          "CONFCLOUD-76630",
+          790
+        ],
+        [
+          "CONFCLOUD-62245",
+          764
+        ]
+      ]
+    },
+    "BCLOUD": {
+      "rows": 9466,
+      "server_counts": {
+        "Answered": 8,
+        "Cannot Reproduce": 1,
+        "Deployed": 1,
+        "Done": 96,
+        "Duplicate": 1309,
+        "Fixed": 2500,
+        "Handled by Support": 1,
+        "Incomplete": 3,
+        "Incorrectly Filed": 1,
+        "Invalid": 317,
+        "Low Engagement": 368,
+        "Not a bug": 1,
+        "Obsolete": 9,
+        "Resolved Locally": 2,
+        "Spam": 1,
+        "Support Request": 1,
+        "Tracked Elsewhere": 2,
+        "Won't Do": 53,
+        "Won't Fix": 3393,
+        "(unresolved)": 1399
+      },
+      "server_top20_votes": [
+        [
+          "BCLOUD-12503",
+          1903
+        ],
+        [
+          "BCLOUD-10471",
+          1223
+        ],
+        [
+          "BCLOUD-18261",
+          1067
+        ],
+        [
+          "BCLOUD-18018",
+          960
+        ],
+        [
+          "BCLOUD-3166",
+          939
+        ],
+        [
+          "BCLOUD-14286",
+          821
+        ],
+        [
+          "BCLOUD-8586",
+          811
+        ],
+        [
+          "BCLOUD-6202",
+          723
+        ],
+        [
+          "BCLOUD-13202",
+          720
+        ],
+        [
+          "BCLOUD-17202",
+          666
+        ],
+        [
+          "BCLOUD-11593",
+          660
+        ],
+        [
+          "BCLOUD-13452",
+          655
+        ],
+        [
+          "BCLOUD-2874",
+          645
+        ],
+        [
+          "BCLOUD-23748",
+          583
+        ],
+        [
+          "BCLOUD-4307",
+          565
+        ],
+        [
+          "BCLOUD-13021",
+          552
+        ],
+        [
+          "BCLOUD-2323",
+          545
+        ],
+        [
+          "BCLOUD-18559",
+          531
+        ],
+        [
+          "BCLOUD-13645",
+          530
+        ],
+        [
+          "BCLOUD-5814",
+          528
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-10-01",
+  "suggestions": 70257,
+  "products": 5,
+  "concentration": {
+    "top_1pct_share": 0.43439067505548207,
+    "top_10pct_share": 0.8652021961854959,
+    "total_votes": 961121,
+    "zero_vote_share": 0.39778242737378483,
+    "median_votes": 1.0
+  },
+  "model": {
+    "all_decided": {
+      "n": 34428,
+      "or_per_doubling": 2.1112091516042555,
+      "or_low": 2.063647367602755,
+      "or_high": 2.1598671128562494,
+      "p": 0.0,
+      "pseudo_r2": 0.3671924624269728
+    },
+    "with_votes": {
+      "n": 16813,
+      "or_per_doubling": 2.8595747169407884,
+      "or_low": 2.7528257258538074,
+      "or_high": 2.970463217111496,
+      "p": 0.0,
+      "pseudo_r2": 0.4042434436901159
+    },
+    "no_wait_control": {
+      "n": 34428,
+      "or_per_doubling": 1.6341966744692962,
+      "or_low": 1.604522302835551,
+      "or_high": 1.6644198501491436,
+      "p": 0.0,
+      "pseudo_r2": 0.17619288050494475
+    },
+    "zero_vote_built": {
+      "n": 4144,
+      "median_days_to_close": 60.0
+    }
+  },
+  "median_years_to_close": {
+    "built": 0.95,
+    "declined": 3.01,
+    "timed out": 3.11
+  },
+  "timed_out_median_votes": 3.0,
+  "timed_out_share_under_10_votes": 0.8681834597327555,
+  "open": 16178,
+  "open_gathering_interest": 15565,
+  "open_median_age_years": 2.1,
+  "top100_open_median_votes": 889,
+  "top100_open_median_age_years": 10.7,
+  "decided": 34428,
+  "built_share_of_decided": 0.2499709538747531
+}

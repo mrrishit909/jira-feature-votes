@@ -1,0 +1,16 @@
+key,product,summary,votes,status,age_years
+JRACLOUD-4812,Jira,Default values of system fields,2799,Future Consideration,22.0
+JRACLOUD-85694,Jira,Ability to customize the fields shown on cards in team-managed projects (backlog + board),2463,Future Consideration,7.9
+JRACLOUD-91595,Jira,Milestones for Basic Roadmaps,2426,Under Consideration,7.6
+JRACLOUD-85680,Jira,Ability to have issues from other projects on a team-managed project/board,1897,Future Consideration,7.9
+JRACLOUD-91572,Jira,Option to drill down to the Subtask level in the Timeline (Formerly Roadmap),1848,In Progress,6.7
+JRACLOUD-96247,Jira,Allow status field to be moved/placed anywhere on the screen,1815,Not Being Considered,1.0
+JRACLOUD-3156,Jira,Required: Project Group Administrator,1773,In Progress,22.6
+JRACLOUD-72631,Jira,Provide users with a plain text markdown editor,1770,Future Consideration,7.2
+JRACLOUD-37520,Jira,Add cloning as a bulk operation,1754,Under Consideration,12.5
+JRACLOUD-85686,Jira,Allow multiple boards in team-managed projects,1739,Future Consideration,7.8
+JSDCLOUD-4328,Jira Service Mgmt,Add fields (view only) in Customer Portal,1723,Under Consideration,10.0
+JRACLOUD-6851,Jira,Allow more than one custom field context to be associated with the same project but different issue types,1618,In Progress,21.3
+JRACLOUD-7266,Jira,Provide ability to customise email templates that are used for notifications and subscriptions,1597,Gathering Interest,21.2
+JRACLOUD-92565,Jira,Ability to create components to team-managed projects,1591,Under Consideration,7.6
+JSDCLOUD-4698,Jira Service Mgmt,Provide an outgoing email logs ,1508,Gathering Interest,9.7
